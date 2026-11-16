@@ -182,7 +182,7 @@ Look in the folder containing the photo you opened. Running a single experiment 
 
 ## 📜 License
 
-No license has been added yet. The repository is public for viewing; an open-source license can be added later if redistribution rights are intended.
+Open source - Feel free to take inspiration!
 
 ---
 
