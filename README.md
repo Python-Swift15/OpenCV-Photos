@@ -180,6 +180,15 @@ Look in the folder containing the photo you opened. Running a single experiment 
 - 🖥️ Optional graphical interface
 - 🧠 More intelligent object segmentation
 
+## 🔗 Related coding projects
+
+These experiments helped develop the image-processing foundations for my DofE coding work.
+
+| Project | Connection |
+| --- | --- |
+| [Image-ASCII](https://github.com/Python-Swift15/Image-ASCII) | Working image-to-ASCII prototype with RGB terminal colours and text styling. |
+| [Encoding-Formats](https://github.com/Python-Swift15/Encoding-Formats) | Text encoding showroom for Unicode, ASCII, multilingual text and byte patterns. |
+
 ## 📜 License
 
 Open source - Feel free to take inspiration!
